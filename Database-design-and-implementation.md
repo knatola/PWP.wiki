@@ -117,7 +117,7 @@ NOTE: The datatypes in this section are Postgresql specific types.
 ||||||| 
 
 
-- table name: currency
+#### currency
 
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
@@ -131,7 +131,7 @@ NOTE: The datatypes in this section are Postgresql specific types.
 |createdAt|DATE|-|creation date|-|-|
 |updatedAt|DATE|-|updated date|-|-| 
 
-- table name: martketdata
+#### martketdata
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
@@ -147,7 +147,7 @@ NOTE: The datatypes in this section are Postgresql specific types.
 |createdAt|DATE|-|creation date|-|-|
 |updatedAt|DATE|-|updated date|-|-| 
 
-- table name: portfolio
+#### portfolio
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
@@ -157,7 +157,7 @@ NOTE: The datatypes in this section are Postgresql specific types.
 |createdAt|DATE|-|creation date|-|-|
 |updatedAt|DATE|-|updated date|-|-| 
 
-- table name: transaction
+#### transaction
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
@@ -168,7 +168,7 @@ NOTE: The datatypes in this section are Postgresql specific types.
 |portfolioId|string|-|Portfolios id that this transaction belongs to|-|foreign key - portfolio|
 |targetCurrency|string|-|the target currency that was bought/sold| some overlap with currency, but is not a key and not a direct reference|| 
 |currency|string|-|the currency that was used to buy target currency or the target currency was sold into| references a currency, but is not a key||
-|type|string| "sell" | "type" | The type of the transaction | non-null |-| 
+|type|string| "sell" - "buy" | The type of the transaction | non-null |-| 
 |createdAt|DATE|-|creation date|-|-|
 |updatedAt|DATE|-|updated date|-|-| 
 
