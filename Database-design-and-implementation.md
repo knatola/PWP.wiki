@@ -172,8 +172,38 @@ NOTE: The datatypes in this section are Postgresql specific types.
 |createdAt|DATE|-|creation date|-|-|
 |updatedAt|DATE|-|updated date|-|-| 
 
-:pencil2: *Do not forget to include a diagram presenting the relations*
+#### holding
 
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
+|id|string|-|id|unique|primarykey| 
+|coinId|string|-|the currency this holding references|-|foreign key - currency| 
+|portfolioId|string|-|the portfolio this holding belongs to|-|foreign key - currency|
+|amount|double|-|Amount of this holding|-||
+|createdAt|DATE|-|creation date|-|-|
+|updatedAt|DATE|-|updated date|-|-| 
+
+:pencil2: *Do not forget to include a diagram presenting the relations*
+Relations:
+```
+	Currency.hasOne(MarketData, {
+		sourceKey: "id",
+		foreignKey: "currencyId",
+		as: "marketData"
+	});
+	MarketData.belongsTo(Currency);
+	Portfolio.hasMany(PortfolioTransaction, {
+		sourceKey: "id",
+		foreignKey: "portfolioId",
+		as: "transactions"
+	});
+	Portfolio.hasMany(Holding, {
+		sourceKey: "id",
+		foreignKey: "portfolioId",
+		as: "holdings"
+	});
+```
 ## Database implementation
 ---
 <details>
