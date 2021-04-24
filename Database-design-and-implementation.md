@@ -106,7 +106,7 @@ You can get a maximum of <strong>3.25</strong> points after completing this sect
 </details>
 
 ---
-
+NOTE: The datatypes in this section are Postgresql specific types.
 :pencil2: *The table can have the following structure*
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
@@ -115,6 +115,57 @@ You can get a maximum of <strong>3.25</strong> points after completing this sect
 ||||||| 
 ||||||| 
 ||||||| 
+
+
+- table name: currency
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
+|id|string|-|id|unique|primarykey| 
+|symbol|string|-|unique|short hand of the name (eg. BTC)|-| 
+|name|text|-|-|name|-|
+|hashingAlgorithm|string|-|currency hashing algorithm||-|
+|image|JSON|-|currency hashing algorithm||-|
+|createdAt|DATE|-|creation date|-|-|
+|updatedAt|DATE|-|updated date|-|-| 
+
+- table name: martketdata
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
+|marketDataId|string|-|id|unique|primarykey| 
+|currentPrice|JSON|-|A json containing current price per supported currency|-|-| 
+|ath|JSON|-|-|A json containing all time high price in supported currencies|-|
+|atl|JSON|-|-|A json containing all time low price in supported currencies|-|
+|athPercentage|JSON|-|-|A json containing percentage change from ath in supported currencies|-|
+|atlPercentage|JSON|-|-|A json containing percentage change from atl supported currencies|-|
+|totalSupply|double|-|Total supply of the currency||-|
+|lastUpdated|string|-|When was the price data last update at upstream data source|-|-|
+|createdAt|DATE|-|creation date|-|-|
+|updatedAt|DATE|-|updated date|-|-| 
+
+- table name: portfolio
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
+|id|string|-|id|unique|primarykey| 
+|name|string|-|name|-|-| 
+|createdAt|DATE|-|creation date|-|-|
+|updatedAt|DATE|-|updated date|-|-| 
+
+- table name: transaction
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
+|id|string|-|id|unique|primarykey| 
+|amount|double|-|amount purchased|-|-| 
+|price|double|-|purchase price|-|-|
+|portfolioId|string|-|Portfolios id that this transaction belongs to|-|foreign key - portfolio|
+|targetCurrency|string|-|the target currency that was bought/sold| some overlap with currency, but is not a key and not a direct reference|| 
+|currency|string|-|the currency that was used to buy target currency or the target currency was sold into| references a currency, but is not a key||
+|type|string| "sell" | "type" | The type of the transaction | non-null |-| 
+|createdAt|DATE|-|creation date|-|-|
+|updatedAt|DATE|-|updated date|-|-| 
 
 :pencil2: *Do not forget to include a diagram presenting the relations*
 
