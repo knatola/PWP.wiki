@@ -185,7 +185,9 @@ NOTE: The datatypes in this section are Postgresql specific types.
 |updatedAt|DATE|-|updated date|-|-| 
 
 :pencil2: *Do not forget to include a diagram presenting the relations*
-Relations:
+
+#### Relations:
+
 ```
 	Currency.hasOne(MarketData, {
 		sourceKey: "id",
