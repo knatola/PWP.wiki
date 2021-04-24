@@ -117,7 +117,7 @@ NOTE: The datatypes in this section are Postgresql specific types.
 ||||||| 
 
 
-- table name: currency
+- table name: currency.  
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
@@ -129,7 +129,7 @@ NOTE: The datatypes in this section are Postgresql specific types.
 |createdAt|DATE|-|creation date|-|-|
 |updatedAt|DATE|-|updated date|-|-| 
 
-- table name: martketdata
+- table name: martketdata.   
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
@@ -144,7 +144,7 @@ NOTE: The datatypes in this section are Postgresql specific types.
 |createdAt|DATE|-|creation date|-|-|
 |updatedAt|DATE|-|updated date|-|-| 
 
-- table name: portfolio
+- table name: portfolio.   
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
@@ -153,7 +153,7 @@ NOTE: The datatypes in this section are Postgresql specific types.
 |createdAt|DATE|-|creation date|-|-|
 |updatedAt|DATE|-|updated date|-|-| 
 
-- table name: transaction
+- table name: transaction.   
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
