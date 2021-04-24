@@ -121,6 +121,15 @@ You can get a maximum of 2.5 points after completing this section.
 |Resource Name 2       |              |                      |
 
 
+Note: resource root `/api/v1`
+
+|  Resource name       | Resource url | Resource description |
+|:-------------------: |:------------:|:--------------------:|
+|currencies       | /currency             | base resource for currencies                     |
+|portfolios       | /portfolios              | base resource for portfolios                     | 
+|categories       | /categories              | base resource for categories                     | 
+
+
 :pencil2: *Draw here your state machine diagram*
 
 
@@ -163,11 +172,14 @@ ___
 
 |         | **GET**|**PUT**|**PATCH**|**POST**|**DELETE**|
 |:------: |:------:|:-----:|:-------:|:------:|:--------:|
-|Resource Name 1|||||| 
-|Resource Name 2||||||  
-|Resource Name 3||||||  
-|Resource Name 4|||||| 
-|Resource Name 5||||||  
+|/currency/search| Free form string search by name and symbol, search term given as url param |-|-|-|-| 
+|/currency/:currencyId| returns a currency | - | - | - | - |  
+|/currency| returns a list of currencies, takes pagination options as url param | - | - | - | - |  
+|/categories| returns list of currency categories | - | - | - | - | 
+|/portfolios | returns a portfolio by name, name gives as url param | - | - | creates new portfolio, "name" required in body | - |
+|/portfolios/:portfolioId/transactions | returns portfolios transactions | - | - | creates new transaction, amount, type, price, currency required in body | - |
+|/portfolios/:portfolioId/transactions/:transactionId | - | updates transaction, amount, type, price, currency optionals in body | - | - | - |  
+|/portfolios/:portfolioId/holdings | returns portfolios holdings | - | - | - | - |  
 
 
 
