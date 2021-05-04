@@ -254,7 +254,9 @@ You can get a maximum of 13.75 points in this section:
 
 
 
-:pencil2: <strong>Include here the link to the hypermedia API documentation </strong>
+:pencil2: <strong>Include here the link to the hypermedia API documentation </strong>.  
+
+Link to the API documentation: http://135.181.248.89:8000/api/v1/docs/
 
 
 
@@ -274,7 +276,10 @@ Explain briefly how your API meets REST principles. Focus specially in the four 
 </details>
 
 ---
-
+Addressability: Every resource is addressable via a URI.
+Uniform interface: HTTP methods are used as should be, interface api is quite simple
+Connectedness: Not much to say about this, paging is quite simple in /currency api
+Statelesness: State is modified only by explicit methods (POST, PUT, DELETE)
 ---
 <details>
 <summary>
