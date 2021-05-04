@@ -270,10 +270,7 @@ Link to the API documentation: http://135.181.248.89:8000/api/v1/docs/
 
 <bloquote>
 Explain briefly how your API meets REST principles. Focus specially in the four principles: <strong>Addressability, Uniform interface, Connectedness, Statlessness</strong>.  
-Addressability: Every resource is addressable via a URI.   
-Uniform interface: HTTP methods are used as should be, interface api is quite simple.  
-Connectedness: Not much to say about this, paging is quite simple in /currency api.  
-Statelesness: State is modified only by explicit methods (POST, PUT, DELETE).  
+
 
 </bloquote>
 
@@ -309,9 +306,12 @@ You can get a maximum of 8.0 points in this section:
 
 
 
-:pencil2: *Write here your text*
+:pencil2: *Write here your text*   
 
-
+Addressability: Every resource is addressable via a URI.   
+Uniform interface: HTTP methods are used as should be, interface api is quite simple.  
+Connectedness: Not much to say about this, paging is quite simple in /currency api.  
+Statelesness: State is modified only by explicit methods (POST, PUT, DELETE).  
 
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
