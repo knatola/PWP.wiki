@@ -143,7 +143,7 @@ In this section you can get a maximum of <strong>1.5 points:</strong>
 
 The api lets fetching of cryptocurrency information, each cryptocurrency also has market data. Api allows creating of a portfolio and adding transactions and holdings to that portfolio. The portfolio then allows the tracking of for example the tracking of difference between current market price and the price of a buy transaction.
 
-[!state_machine](https://i.imgur.com/Kq59OSe.png)
+![state machine](https://i.imgur.com/Kq59OSe.png)
 
 ## API uses
 ---
