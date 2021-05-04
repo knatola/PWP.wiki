@@ -133,6 +133,7 @@ Note: resource root `/api/v1`
 :pencil2: *Draw here your state machine diagram*
 
 
+![state machine](https://imgur.com/a/JtSsBqq)
 
 ## Uniform interface
 
