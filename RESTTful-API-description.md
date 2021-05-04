@@ -139,9 +139,11 @@ In this section you can get a maximum of <strong>1.5 points:</strong>
 
 
 
-:pencil2: *Write here your text and draw the diagram*
+:pencil2: *Write here your text and draw the diagram*   
+
 The api lets fetching of cryptocurrency information, each cryptocurrency also has market data. Api allows creating of a portfolio and adding transactions and holdings to that portfolio. The portfolio then allows the tracking of for example the tracking of difference between current market price and the price of a buy transaction.
 
+[!state_machine](https://i.imgur.com/Kq59OSe.png)
 
 ## API uses
 ---
@@ -180,9 +182,10 @@ In this section you can get a maximum of <strong>1.75 points</strong>
 
 
 
-:pencil2: *Write here your text*
-The API could be used for example a browser (web application) or a mobile application.
+:pencil2: *Write here your text*.  
 
+The API could be used for example a browser (web application) or a mobile application.
+These clients could implement cryptocurrency tracking capabilities.
 
 ## Related work
 ---
@@ -223,7 +226,8 @@ You can get a maximum of <strong>2.5 points</strong> in this secton:
 
 
 
-:pencil2: *Write here your text*
+:pencil2: *Write here your text*.  
+
 The Coingecko API (https://www.coingecko.com/api/documentations/v3) which is used in this project for fetching cryptocurrency market data is obviously somewhat similar. This projects api enables more query abilities to the api and the Coingecko API doesn't have the portfolio functionality.
 
 
