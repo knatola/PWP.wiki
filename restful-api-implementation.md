@@ -74,7 +74,8 @@ A list of all implemented resources. Consider that not all resources that you ha
 
 
 
-:pencil2: *Write here your text*
+:pencil2: *Write here your text*.  
+
 Same resources as was presented in previous section.
 
 
