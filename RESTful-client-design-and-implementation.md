@@ -77,6 +77,8 @@ You can get a maximum of 1.0 points in this section:
 
 ---
 
+The GUI is a software for people to create portfolios of cryptocurrencies. People can search and filter cryptocurrencies with the web application and add different cryptocurrencies to their portfolio. The software can also be used to create transactions to keep track of the price gains or losses of their buy and sell transactions. 
+
 ### Functional requirements
 
 ---
@@ -152,6 +154,9 @@ You can get a maximum of 1.5 points in this section:
 </details>
 
 ---
+Image of the GUI layout below.
+
+![state machine](https://i.imgur.com/ULC8O3A.png)
 
 :pencil2: *Add your diagrams here*
 
@@ -267,6 +272,12 @@ Draw the screen workflow of your client (which are the possible screens that you
 ---
 
 :pencil2: *Implement your client and include a few screenshots of the final version of the client to show that meets the requirements*
+
+Image of the GUI layout below.
+
+![state machine](https://i.imgur.com/ULC8O3A.png)
+
+Site available:
 
 http://135.181.248.89:8000/currencies
 
